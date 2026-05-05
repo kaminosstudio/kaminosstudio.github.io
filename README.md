@@ -1,72 +1,29 @@
-# Kaminos Studio GitHub Pages Site
+# Kaminos Studio
 
-Mini-site statique pour Kaminos Studio, destiné à héberger la politique de confidentialité du jeu Android **Mirage** pour Google Play Console.
+Kaminos Studio est un studio indépendant basé en France, dédié à la création de jeux et d’expériences interactives sobres, accessibles et atmosphériques.
 
-Le site est volontairement simple :
+## Projets
 
-- HTML et CSS uniquement ;
-- aucune dépendance externe ;
-- aucun tracking ;
-- aucun analytics ;
-- aucun cookie ;
-- aucun outil de build.
+### Mirage
 
-## Structure
+Mirage est un jeu Android de mémoire visuelle et de perception.
 
-```text
-/
-├── index.html
-├── privacy/
-│   └── mirage/
-│       └── index.html
-├── assets/
-│   ├── css/
-│   │   └── style.css
-│   └── img/
-│       ├── logo-kaminos-square.png
-│       ├── logo-kaminos-symbol.png
-│       └── logo-kaminos-horizontal.png
-├── robots.txt
-├── sitemap.xml
-├── .nojekyll
-└── README.md
-```
+Le joueur observe une grille de couleurs, la mémorise, puis doit retrouver ce qui a changé — ou comprendre que rien n’a changé.
 
-## Logos
+Statut : sortie Android en préparation.
 
-Place les fichiers suivants dans `assets/img/` :
+## Site
 
-- `logo-kaminos-square.png`
-- `logo-kaminos-symbol.png`
-- `logo-kaminos-horizontal.png`
+Ce dépôt héberge le site public de Kaminos Studio via GitHub Pages.
 
-Le site utilise `logo-kaminos-horizontal.png` dans l'en-tête et `logo-kaminos-symbol.png` comme favicon.
+URL : https://kaminosstudio.github.io/
 
-## GitHub Pages
+## Politique de confidentialité
 
-1. Crée un repository GitHub, par exemple `kaminos-studio`.
-2. Ajoute tous les fichiers de ce dossier au repository.
-3. Dans GitHub, ouvre `Settings` puis `Pages`.
-4. Dans `Build and deployment`, choisis `Deploy from a branch`.
-5. Sélectionne la branche `main` et le dossier `/root`.
-6. Sauvegarde.
+Politique de confidentialité de Mirage :
 
-GitHub Pages publiera ensuite le site à une URL de ce type :
+https://kaminosstudio.github.io/privacy/mirage/
 
-```text
-https://USERNAME.github.io/kaminos-studio/
-```
+## Contact
 
-## Sitemap
-
-Remplace `USERNAME` dans `sitemap.xml` par ton nom d'utilisateur GitHub.
-
-Si le nom du repository n'est pas `kaminos-studio`, remplace aussi `kaminos-studio` par le nom exact du repository dans `sitemap.xml` et `robots.txt`.
-
-## URL à copier dans Google Play Console
-
-```text
-https://USERNAME.github.io/kaminos-studio/privacy/mirage/
-```
-
-Remplace `USERNAME` par ton nom d'utilisateur GitHub.
+kaminosstudio@gmail.com
