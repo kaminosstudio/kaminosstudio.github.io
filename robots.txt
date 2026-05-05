@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaminosstudio.github.io/kaminos-studio/sitemap.xml
